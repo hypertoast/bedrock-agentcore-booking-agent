@@ -5,7 +5,7 @@ Amazon Bedrock AgentCore Runtime. It answers questions from a knowledge base and
 bookings through DynamoDB-backed tools, using a restaurant-reservation scenario.
 
 Built during an AWS hands-on workshop (2026), working from the workshop's reference code:
-[](https://github.com/aws-samples/amazon-bedrock-workshop)
+[aws-samples/amazon-bedrock-workshop](https://github.com/aws-samples/amazon-bedrock-workshop)
 
 ## Architecture
 
